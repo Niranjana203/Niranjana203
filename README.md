@@ -17,13 +17,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/[YOUR_USERNAME]?tab=followers">
-    <img src="https://img.shields.io/github/followers/[YOUR_USERNAME]?style=for-the-badge&logo=github&color=EF93C4&labelColor=302032" alt="Followers"/>
+  <a href="https://github.com/Niranjana203?tab=followers">
+    <img src="https://img.shields.io/github/followers/Niranjana203?style=for-the-badge&logo=github&color=EF93C4&labelColor=302032" alt="Followers"/>
   </a>
-  <a href="https://github.com/[YOUR_USERNAME]?tab=stars">
-    <img src="https://img.shields.io/github/stars/[YOUR_USERNAME]?style=for-the-badge&logo=github&color=FF69B4&labelColor=302032" alt="Stars"/>
+  <a href="https://github.com/Niranjana203?tab=stars">
+    <img src="https://img.shields.io/github/stars/Niranjana203?style=for-the-badge&logo=github&color=FF69B4&labelColor=302032" alt="Stars"/>
   </a>
-  <img src="https://komarev.com/ghpvc/?username=[YOUR_USERNAME]&label=Profile%20Views&color=EF93C4&style=for-the-badge" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=Niranjana203&label=Profile%20Views&color=EF93C4&style=for-the-badge" alt="Profile views"/>
 </p>
 
 ---
