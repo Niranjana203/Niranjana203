@@ -8,7 +8,7 @@
   <img width="100%" alt="Pink GitHub welcome banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=38&fontColor=FFFFFF"/>
 </picture>
 
-<h1 align="center">Hey there, I'm [YOUR_NAME] 👋</h1>
+<h1 align="center">Hey there, I'm Niranjana Devi 👋</h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
